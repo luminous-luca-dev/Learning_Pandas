@@ -13,3 +13,6 @@ pd.Series(
 
 df=pd.read_excel('user_data.xlsx')
 print(df)
+
+df1=df.loc['0':'2', :]
+print(df1)
